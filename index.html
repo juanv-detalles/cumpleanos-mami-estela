@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Una sorpresa para mami Estela</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky"></div><div class="moon"></div>
+
+<section id="cover">
+  <p class="small">12 DE DICIEMBRE</p>
+  <h1>Una sorpresa<br>para ustedes</h1>
+  <p>Hay un mensaje de mami Estela esperándolos</p>
+  <div class="env" id="env"><div class="flap"></div><div class="seal">💌</div></div>
+  <button id="openBtn">Toca para abrir</button>
+</section>
+
+<section id="vid" hidden>
+  <h2>Mami Estela quiere decirles algo</h2>
+  <div class="vwrap"><video id="v" playsinline controls preload="metadata" poster="poster.jpg" src="video.mp4"></video></div>
+  <button class="ghost" id="skip">Ir a la carta</button>
+</section>
+
+<section id="letter" hidden>
+  <h2>Una carta para ustedes</h2>
+  <div class="paper" id="paper"></div>
+  <p class="small" id="tap">Toca la carta para verla completa</p>
+  <button id="toStars" hidden>Ver las estrellas ✨</button>
+</section>
+
+<section id="stars" hidden>
+  <h2>Diez estrellas que ella cuida</h2>
+  <p>Desde el cielo, mami Estela los mira a cada uno</p>
+  <div class="names" id="names"></div>
+  <button id="toCandle" hidden>Continuar 🕯️</button>
+</section>
+
+<section id="candle" hidden>
+  <h2>Pidamos un deseo</h2>
+  <p>Toca la velita y envíale tu cariño a mami Estela</p>
+  <div class="cake" id="cake"><div class="stick"></div><div class="flame"></div></div>
+</section>
+
+<section id="end" hidden>
+  <h1 class="big">¡SORPRESA!</h1>
+  <h2>Feliz cumpleaños en el cielo,<br>mami Estela 🕊️</h2>
+  <p class="small">12 DE DICIEMBRE · CON TODO NUESTRO AMOR</p>
+  <button id="again">Volver a ver el video</button>
+</section>
+
+<audio id="bgm" loop preload="auto" src="musica.mp3"></audio>
+<button id="mute" hidden aria-label="Música">🔊</button>
+
+<script src="script.js"></script>
+</body>
+</html>
